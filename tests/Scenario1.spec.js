@@ -15,7 +15,7 @@ test('Test Scenario 1: verify entered message', async ({ page }) => {
 
   const messageValue = 'Welcome to TestMu AI';
   const messageInput = page.locator('//input[@id="user-message"]');
-  
+
   await messageInput.fill(messageValue);
   await expect(messageInput).toHaveValue(messageValue);
 

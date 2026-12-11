@@ -1,5 +1,6 @@
 const { test, expect } = require('@playwright/test');
 
+
 test('Test Scenario 2: Drag & Drop Slider to 95', async ({ page }) => {
   // 1. Open the Selenium Playground page and click "Drag & Drop Sliders"
   await page.goto('https://www.testmuai.com/selenium-playground/', {
